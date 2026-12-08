@@ -468,7 +468,7 @@ module.exports = async function handler(req, res) {
         customer_name: (req.query.name || 'Customer').trim(),
         customer_email: (req.query.to || req.query.email || '').trim(),
         customer_phone: '',
-        product_id: 'dm-696tgkf59s',
+        product_id: 'dm-3b68ccca-e34b-477a-bf38-b003d6c080b9',
         product_name: 'Hisense 14kg Top Loader Washing Machine',
         product_price: 597,
         currency: 'ZAR',
